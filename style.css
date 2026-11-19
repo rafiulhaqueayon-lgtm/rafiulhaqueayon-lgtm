@@ -754,3 +754,18 @@ section { scroll-margin-top: 90px; }
 .publications h3 { font-size: 1.15rem; line-height: 1.55; margin-bottom: 10px; }
 .publications h3 a:hover { color: var(--accent); }
 .publication-link { display: block; width: fit-content; margin-top: 12px; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Achievements only: existing gallery photo styles and original image proportions. */
+.achievements-page .achievement-list { padding-bottom: 72px; }
+.achievements-page .achievement-entry { padding: 40px 0; border-top: 1px solid var(--border); }
+.achievements-page .achievement-entry h2 { font-size: clamp(1.35rem, 2.5vw, 1.85rem); line-height: 1.35; margin-bottom: 24px; }
+.achievements-page .achievement-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: start; }
+.achievements-page .achievement-photos > :only-child { grid-column: 1 / -1; width: 100%; max-width: 680px; justify-self: center; }
+.achievements-page .achievement-copy { margin-top: 24px; color: var(--text-dim); line-height: 1.85; }
+.achievements-page .achievement-copy p + p { margin-top: 16px; }
+.achievements-page .achievement-copy strong { color: var(--text); }
+.achievements-page .achievement-copy a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) {
+  .achievements-page .achievement-photos { grid-template-columns: 1fr; gap: 20px; }
+  .achievements-page .achievement-entry { padding: 32px 0; }
+}
