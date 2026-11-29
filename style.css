@@ -769,3 +769,9 @@ section { scroll-margin-top: 90px; }
   .achievements-page .achievement-photos { grid-template-columns: 1fr; gap: 20px; }
   .achievements-page .achievement-entry { padding: 32px 0; }
 }
+
+/* Footer social logos: retain existing colors, borders and hover effects. */
+.contact-socials a.social-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 10px; flex: 0 0 44px; }
+.contact-socials .social-icon svg { display: block; width: 22px; height: 22px; fill: currentColor; }
+
+.contact-socials:has(.social-icon) { gap: 10px; }
